@@ -1,0 +1,66 @@
+{
+ "checked": "2026-11-29",
+ "changed": "2026-11-29T11:34:21+00:00",
+ "sites": [
+  {
+   "key": "bad-intentions-tracker.",
+   "url": "https://greenerhealthwny-crypto.github.io/bad-intentions-tracker./",
+   "title": "225 Pounds of Bad Intentions",
+   "desc": "A public 168 → 225 lb weight-gain tracker, synced daily from Apple Health.",
+   "icon": "🏋️",
+   "section": "Personal",
+   "order": 1,
+   "track": "link-bad-intentions"
+  },
+  {
+   "key": "recall-watch.html",
+   "url": "https://greenerhealthwny-crypto.github.io/recall-watch.html/",
+   "title": "Recall Watch",
+   "desc": "An iOS app prototype for food recall alerts.",
+   "icon": "📱",
+   "section": "Food and farming",
+   "order": 2,
+   "track": "link-recall-watch"
+  },
+  {
+   "key": "Worldcup/8ball",
+   "url": "https://greenerhealthwny-crypto.github.io/Worldcup/8ball/",
+   "title": "Magic 8 Ball: Deep Talk",
+   "desc": "Shake the ball, get a deep question, and answer it together.",
+   "icon": "🎱",
+   "section": "Play and think",
+   "order": 1,
+   "track": "link-8ball"
+  },
+  {
+   "key": "Worldcup/daily-strategy-drill",
+   "url": "https://greenerhealthwny-crypto.github.io/Worldcup/daily-strategy-drill/",
+   "title": "Daily Strategy Drill",
+   "desc": "10 minutes a day for logic, reasoning and strategy, plus an idea forge and a quiz.",
+   "icon": "♟️",
+   "section": "Play and think",
+   "order": 2,
+   "track": "link-strategy-drill"
+  },
+  {
+   "key": "Worldcup/recall",
+   "url": "https://greenerhealthwny-crypto.github.io/Worldcup/recall/",
+   "title": "Recall Radar",
+   "desc": "FDA food recalls explained, safer crop swaps, and what's in season from Florida to Maine.",
+   "icon": "🛡️",
+   "section": "Food and farming",
+   "order": 1,
+   "track": "link-recall-radar"
+  },
+  {
+   "key": "ag-bracket",
+   "url": "https://greenerhealthwny-crypto.github.io/Worldcup/wc-final.pdf",
+   "title": "World Cup Agricultural Bracket",
+   "desc": "2026 World Cup countries, each paired with its signature crop. PDF.",
+   "icon": "⚽",
+   "section": "Food and farming",
+   "order": 3,
+   "track": "link-ag-bracket"
+  }
+ ]
+}
