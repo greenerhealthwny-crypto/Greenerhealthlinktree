@@ -68,6 +68,14 @@
   },
   "agency-agents": {
    "hide": true
+  },
+  "Worldcup/florida-crops": {
+   "title": "Florida Crop Finder",
+   "desc": "What's in season in Florida, growers and packers to buy from direct, cheapest price per pound, and ideas for what to do with a bulk buy.",
+   "icon": "🥬",
+   "section": "Food and farming",
+   "order": 3,
+   "track": "link-florida-crops"
   }
  },
  "extra": [
