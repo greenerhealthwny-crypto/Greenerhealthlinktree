@@ -1,6 +1,6 @@
 {
  "checked": "2026-11-30",
- "changed": "2026-11-29T11:34:21+00:00",
+ "changed": "2026-11-30T06:47:41+00:00",
  "sites": [
   {
    "key": "bad-intentions-tracker.",
@@ -41,6 +41,16 @@
    "section": "Play and think",
    "order": 2,
    "track": "link-strategy-drill"
+  },
+  {
+   "key": "Worldcup/florida-crops",
+   "url": "https://greenerhealthwny-crypto.github.io/Worldcup/florida-crops/",
+   "title": "Florida Crop Finder",
+   "desc": "What's in season in Florida, growers and packers to buy from direct, cheapest price per pound, and ideas for what to do with a bulk buy.",
+   "icon": "🥬",
+   "section": "Food and farming",
+   "order": 3,
+   "track": "link-florida-crops"
   },
   {
    "key": "Worldcup/recall",
