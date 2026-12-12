@@ -1,6 +1,6 @@
 {
- "checked": "2026-12-11",
- "changed": "2026-11-30T06:47:41+00:00",
+ "checked": "2026-12-12",
+ "changed": "2026-12-12T09:55:20+00:00",
  "sites": [
   {
    "key": "bad-intentions-tracker.",
@@ -21,6 +21,16 @@
    "section": "Food and farming",
    "order": 2,
    "track": "link-recall-watch"
+  },
+  {
+   "key": "recall-watch.html/dopamine-adhd",
+   "url": "https://greenerhealthwny-crypto.github.io/recall-watch.html/dopamine-adhd/",
+   "title": "Dopamine & ADHD — an interactive 3D explainer",
+   "desc": "A gentle, interactive 3D explainer of dopamine pathways, ADHD, stimulant timing and food interactions. Educational illustration, simplified. Not medical advice.",
+   "icon": "🌐",
+   "section": "New sites",
+   "order": 99,
+   "track": "link-dopamine-adhd"
   },
   {
    "key": "Worldcup/8ball",
