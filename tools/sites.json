@@ -33,6 +33,14 @@
    "order": 2,
    "track": "link-recall-watch"
   },
+  "recall-watch.html/crop-log": {
+   "title": "Crop Log",
+   "desc": "Record seeding, sprays and harvests, and look up any lot. Entries stay in your browser.",
+   "icon": "📒",
+   "section": "Food and farming",
+   "order": 3,
+   "track": "link-crop-log"
+  },
   "Worldcup/8ball": {
    "title": "Magic 8 Ball: Deep Talk",
    "desc": "Shake the ball, get a deep question, and answer it together.",
