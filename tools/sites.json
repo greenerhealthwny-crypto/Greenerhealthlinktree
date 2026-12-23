@@ -7,7 +7,8 @@
   "Food and farming",
   "Play and think",
   "Personal",
-  "New sites"
+  "New sites",
+  "Work with me"
  ],
  "skip_folders": [
   "tools",
@@ -76,6 +77,14 @@
   },
   "agency-agents": {
    "hide": true
+  },
+  "Greenerhealthlinktree/intake": {
+   "title": "Start working with Greenerhealth",
+   "desc": "New business? Answer a few quick questions and Steven will get back to you.",
+   "icon": "🤝",
+   "section": "Work with me",
+   "order": 1,
+   "track": "link-intake"
   },
   "Worldcup/florida-crops": {
    "title": "Florida Crop Finder",
