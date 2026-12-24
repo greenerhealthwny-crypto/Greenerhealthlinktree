@@ -1,6 +1,6 @@
 {
  "checked": "2026-12-24",
- "changed": "2026-12-23T00:55:23+00:00",
+ "changed": "2026-12-24T19:14:16+00:00",
  "sites": [
   {
    "key": "bad-intentions-tracker.",
@@ -81,6 +81,16 @@
    "section": "Food and farming",
    "order": 3,
    "track": "link-florida-crops"
+  },
+  {
+   "key": "Worldcup/florida-snap",
+   "url": "https://greenerhealthwny-crypto.github.io/Worldcup/florida-snap/",
+   "title": "Florida Food Finder: SNAP stores and food pantries",
+   "desc": "Find Florida stores that take SNAP (EBT) and food pantries with the days they give out food. Search by town, ZIP code or your location.",
+   "icon": "🌐",
+   "section": "New sites",
+   "order": 99,
+   "track": "link-florida-snap"
   },
   {
    "key": "Worldcup/recall",
