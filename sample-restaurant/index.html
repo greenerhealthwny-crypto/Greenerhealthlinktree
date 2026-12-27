@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Tin Skillet: sample restaurant website</title>
+<meta name="description" content="A sample restaurant website by Steven Jeanty. The Tin Skillet is a made-up restaurant.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bowlby+One&family=Karla:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--lake:#0d4a55;--deep:#08333b;--yolk:#ffc02e;--mist:#eaf4f3;--ink:#10292d;--white:#fff}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font:18px/1.55 Karla,system-ui,sans-serif;color:var(--ink);background:var(--white)}
+h1,h2{font-family:"Bowlby One",Impact,sans-serif;font-weight:400;line-height:1.02;margin:0;text-wrap:balance}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--yolk);outline-offset:3px;box-shadow:0 0 0 3px var(--deep)}
+.sample{background:var(--yolk);color:var(--ink);padding:10px 20px;text-align:center;font-size:16px}
+.wrap{max-width:1060px;margin:0 auto;padding:0 22px}
+.hero{background:var(--lake);color:var(--white);overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.05fr 1fr;align-items:center;min-height:560px;gap:20px}
+.hero h1{font-size:clamp(50px,8.2vw,98px)}
+.hero p{font-size:21px;max-width:26em;margin:20px 0 0}
+.status{display:inline-block;margin-top:22px;font-weight:700;font-size:19px}
+.status::before{content:"";display:inline-block;width:12px;height:12px;border-radius:50%;background:var(--dot,#9fc4c4);margin-right:10px}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.btn{display:inline-block;padding:14px 24px;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid var(--yolk)}
+.btn.main{background:var(--yolk);color:var(--ink)}
+.pan{width:128%;max-width:none;margin:-10px -16% -30px 0}
+section{padding:72px 0}
+h2{font-size:clamp(32px,4.6vw,48px);color:var(--lake)}
+.tabs{display:flex;gap:8px;margin:24px 0 8px}
+.tabs button{font:700 18px Karla,sans-serif;padding:11px 22px;border:2px solid var(--lake);background:none;color:var(--lake);border-radius:999px;cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--lake);color:var(--white)}
+.menu{display:grid;grid-template-columns:1fr 1fr;gap:0 56px;margin:0;padding:0;list-style:none}
+.menu[hidden]{display:none}
+.menu li{display:grid;grid-template-columns:1fr auto;gap:2px 16px;padding:18px 0;border-bottom:2px solid var(--mist)}
+.menu b{font-size:20px}
+.menu span{font-weight:700}
+.menu p{margin:0;grid-column:1;color:#3c5a5e}
+.visit{background:var(--mist)}
+.visit .wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px}
+table{width:100%;border-collapse:collapse;margin-top:18px}
+td{padding:9px 0;border-bottom:1px solid #c3dada}
+td:last-child{text-align:right}
+tr.today td{font-weight:700}
+address{font-style:normal;margin:18px 0}
+footer{background:var(--deep);color:var(--white);padding:28px 0}
+@media(max-width:760px){
+.hero .wrap{grid-template-columns:1fr;padding-top:44px}
+.pan{width:112%;margin:0 -6% -90px}
+.menu,.visit .wrap{grid-template-columns:1fr}
+section{padding:52px 0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="sample">This is a sample website by Steven Jeanty. The Tin Skillet is a made-up restaurant.</div>
+<header class="hero"><div class="wrap">
+<div>
+<h1>The Tin Skillet</h1>
+<p>Breakfast all day and lunch until two, cooked on cast iron in Newberry, Florida.</p>
+<div class="status" id="status" role="status">Open Tuesday to Sunday, 6:30 AM to 2 PM</div>
+<div class="actions"><a class="btn main" href="tel:+13525550142">Call to order</a><a class="btn" href="#menu">See the menu</a></div>
+</div>
+<svg class="pan" viewBox="0 0 600 560" role="img" aria-label="A cast iron skillet with two fried eggs, bacon and tomatoes">
+<g transform="rotate(-24 300 280)">
+<path d="M478 254h150q26 0 26 26t-26 26H478z" fill="#132023"/><circle cx="626" cy="280" r="10" fill="#0d4a55"/>
+<circle cx="280" cy="280" r="222" fill="#132023"/><circle cx="280" cy="280" r="196" fill="#24363a"/>
+<path d="M150 214c22-58 92-74 134-42s50 88 6 116-70 18-104 10-50-46-36-84z" fill="#fff"/>
+<circle cx="222" cy="226" r="37" fill="#ffc02e"/><path d="M202 214q8-15 24-14" stroke="#fff" stroke-width="7" stroke-linecap="round" fill="none"/>
+<path d="M286 316c20-44 86-52 118-20s26 86-14 104-66 8-92-6-24-50-12-78z" fill="#fff"/>
+<circle cx="344" cy="346" r="35" fill="#ffc02e"/><path d="M325 335q8-14 23-13" stroke="#fff" stroke-width="7" stroke-linecap="round" fill="none"/>
+<g fill="none" stroke-linecap="round"><path d="M132 330q22 24 48 12t46 18 30 44" stroke="#a63a2e" stroke-width="32"/><path d="M132 330q22 24 48 12t46 18 30 44" stroke="#f3c3a8" stroke-width="8"/>
+<path d="M322 136q26 6 40 32t42 32 34 34" stroke="#a63a2e" stroke-width="32"/><path d="M322 136q26 6 40 32t42 32 34 34" stroke="#f3c3a8" stroke-width="8"/></g>
+<circle cx="176" cy="404" r="23" fill="#d8412f"/><circle cx="222" cy="436" r="20" fill="#d8412f"/><circle cx="418" cy="272" r="20" fill="#d8412f"/>
+<g fill="#5fa15a"><circle cx="262" cy="222" r="5"/><circle cx="178" cy="262" r="5"/><circle cx="386" cy="372" r="5"/><circle cx="312" cy="380" r="5"/><circle cx="244" cy="180" r="5"/></g>
+</g></svg>
+</div></header>
+<main>
+<section id="menu"><div class="wrap">
+<h2>Menu</h2>
+<div class="tabs" role="tablist" aria-label="Menu"><button role="tab" id="t1" aria-controls="m1" aria-selected="true">Breakfast</button><button role="tab" id="t2" aria-controls="m2" aria-selected="false" tabindex="-1">Lunch</button></div>
+<ul class="menu" id="m1" role="tabpanel" aria-labelledby="t1">
+<li><b>Two eggs, any way</b><span>$8</span><p>With grits or potatoes, and toast</p></li>
+<li><b>Skillet hash</b><span>$11</span><p>Smoked pork, sweet potato, peppers and a fried egg</p></li>
+<li><b>Blueberry hotcakes</b><span>$9</span><p>Three cakes with Florida berries in season</p></li>
+<li><b>Sausage biscuit</b><span>$6</span><p>Buttermilk biscuit, add gravy for $2</p></li>
+<li><b>Shrimp and grits</b><span>$14</span><p>Stone-ground grits, bacon and scallions</p></li>
+<li><b>Coffee</b><span>$3</span><p>Free refills</p></li>
+</ul>
+<ul class="menu" id="m2" role="tabpanel" aria-labelledby="t2" hidden>
+<li><b>Skillet burger</b><span>$12</span><p>Sharp cheddar, onions and a toasted bun</p></li>
+<li><b>Fried catfish plate</b><span>$14</span><p>Hushpuppies, slaw and one side</p></li>
+<li><b>Tomato sandwich</b><span>$8</span><p>Local tomatoes, mayo and black pepper</p></li>
+<li><b>Vegetable plate</b><span>$10</span><p>Any four sides with cornbread</p></li>
+<li><b>Chicken salad</b><span>$11</span><p>On greens or toast</p></li>
+<li><b>Sweet tea</b><span>$3</span><p>Or half and half</p></li>
+</ul>
+</div></section>
+<section class="visit"><div class="wrap">
+<div><h2>Hours</h2><table id="hours"><tbody>
+<tr data-d="1"><td>Monday</td><td>Closed</td></tr><tr data-d="2"><td>Tuesday</td><td>6:30 AM to 2 PM</td></tr><tr data-d="3"><td>Wednesday</td><td>6:30 AM to 2 PM</td></tr><tr data-d="4"><td>Thursday</td><td>6:30 AM to 2 PM</td></tr><tr data-d="5"><td>Friday</td><td>6:30 AM to 2 PM</td></tr><tr data-d="6"><td>Saturday</td><td>6:30 AM to 2 PM</td></tr><tr data-d="0"><td>Sunday</td><td>6:30 AM to 2 PM</td></tr>
+</tbody></table></div>
+<div><h2>Find us</h2><address>Downtown Newberry, Florida<br>Parking behind the building</address>
+<p>Big group? Call ahead and we'll push some tables together.</p>
+<div class="actions"><a class="btn main" href="https://www.google.com/maps/search/?api=1&amp;query=Newberry%2C+Florida">Get directions</a><a class="btn" href="tel:+13525550142">352-555-0142</a></div></div>
+</div></section>
+</main>
+<footer><div class="wrap">Want a website like this for your restaurant or farm? <a href="../websites/">Talk to Steven</a>.</div></footer>
+<script>
+const parts=Object.fromEntries(new Intl.DateTimeFormat("en-US",{timeZone:"America/New_York",weekday:"short",hour:"numeric",minute:"numeric",hourCycle:"h23"}).formatToParts(new Date()).map(p=>[p.type,p.value]));
+const day=["Sun","Mon","Tue","Wed","Thu","Fri","Sat"].indexOf(parts.weekday),mins=+parts.hour*60+ +parts.minute;
+const isOpen=day!==1&&mins>=390&&mins<840,badge=document.getElementById("status");
+badge.textContent=isOpen?"Open now until 2 PM":day!==1&&mins<390?"Closed now. Opens today at 6:30 AM":day===0||day===1?"Closed now. Opens Tuesday at 6:30 AM":"Closed now. Opens tomorrow at 6:30 AM";
+badge.style.setProperty("--dot",isOpen?"#7be08a":"#9fc4c4");
+document.querySelector(`#hours [data-d="${day}"]`).classList.add("today");
+const tabs=[...document.querySelectorAll("[role=tab]")];
+function showMenu(tab){tabs.forEach(t=>{const on=t===tab;t.setAttribute("aria-selected",on);t.tabIndex=on?0:-1;document.getElementById(t.getAttribute("aria-controls")).hidden=!on})}
+tabs.forEach((t,i)=>{t.onclick=()=>showMenu(t);t.onkeydown=e=>{if(e.key==="ArrowRight"||e.key==="ArrowLeft"){const next=tabs[1-i];showMenu(next);next.focus()}}});
+</script>
+</body></html>
