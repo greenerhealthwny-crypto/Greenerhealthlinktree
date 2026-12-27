@@ -1,6 +1,6 @@
 {
- "checked": "2026-12-26",
- "changed": "2026-12-24T19:14:16+00:00",
+ "checked": "2026-12-27",
+ "changed": "2026-12-27T06:32:22+00:00",
  "sites": [
   {
    "key": "bad-intentions-tracker.",
@@ -21,6 +21,26 @@
    "section": "Work with me",
    "order": 1,
    "track": "link-intake"
+  },
+  {
+   "key": "Greenerhealthlinktree/sample-restaurant",
+   "url": "https://greenerhealthwny-crypto.github.io/Greenerhealthlinktree/sample-restaurant/",
+   "title": "The Tin Skillet: sample restaurant website",
+   "desc": "A sample restaurant website by Steven Jeanty. The Tin Skillet is a made-up restaurant.",
+   "icon": "🌐",
+   "section": "New sites",
+   "order": 99,
+   "track": "link-sample-restaurant"
+  },
+  {
+   "key": "Greenerhealthlinktree/websites",
+   "url": "https://greenerhealthwny-crypto.github.io/Greenerhealthlinktree/websites/",
+   "title": "Websites for local restaurants, farms and nonprofits",
+   "desc": "Steven Jeanty builds and updates simple websites from Newberry, Florida.",
+   "icon": "🌐",
+   "section": "New sites",
+   "order": 99,
+   "track": "link-websites"
   },
   {
    "key": "recall-watch.html",
