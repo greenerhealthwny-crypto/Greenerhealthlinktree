@@ -1,0 +1,24 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Your soup joumou table pack</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chango&family=Nunito:wght@400;700;800&display=swap">
+<style>
+:root{color-scheme:light;--bg:#f8e2b6;--squash:#efb562;--ink:#4b2c1c;--leaf:#2f6549;--cream:#fff6e2}
+*{box-sizing:border-box;min-width:0}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Nunito,system-ui,sans-serif;overflow-x:clip}
+h1{font:400 clamp(30px,6vw,46px)/1.08 Chango,Nunito,sans-serif;margin:0 0 10px}p{margin:0 0 12px;max-width:62ch}header{background:var(--squash)}.w{max-width:1100px;margin:auto;padding:26px 16px}
+label{display:block;font-weight:700;margin:14px 0 4px}input,textarea,select{width:100%;min-height:48px;border:2px solid var(--ink);border-radius:12px;padding:10px 14px;font:17px Nunito,system-ui,sans-serif;background:var(--cream);color:var(--ink)}
+.b{min-height:50px;padding:12px 20px;margin:16px 8px 0 0;border:0;border-radius:12px;background:var(--leaf);color:var(--cream);font:800 17px Nunito,system-ui,sans-serif;cursor:pointer}.b.q{background:var(--ink)}.b:disabled{opacity:.6}:focus-visible{outline:3px solid var(--leaf);outline-offset:3px}
+.small{font-size:15px;margin-top:8px}#status,#gateNote{font-weight:800;min-height:26px;margin-top:12px}.role{display:grid;grid-template-columns:1fr 1.2fr;align-items:center;gap:10px;margin:6px 0;overflow-wrap:anywhere}
+.cols{display:grid;grid-template-columns:minmax(0,1fr);gap:28px}#previews{display:flex;gap:16px;overflow-x:auto;padding-bottom:12px;align-items:flex-start}figure{margin:0;flex:none}figure canvas{display:block;height:360px;width:auto;border-radius:8px}figcaption{font-weight:700;margin-top:6px}
+@media(min-width:900px){.cols{grid-template-columns:380px minmax(0,1fr)}#previews{flex-wrap:wrap}}
+</style></head><body><header><div class="w"><h1>Set your table</h1><p>Type your family name and who's coming. Watch the pages fill in, then save them and print.</p></div></header>
+<main class="w"><form id="gate"><label for="code">Your pack code</label><input id="code" autocomplete="off" autocapitalize="characters" placeholder="SOUP-0000-0000-0000"><button class="b">Open my pack</button><p id="gateNote" role="status"></p><p>The code is in the "Start here" file you got from Etsy. Don't have a pack yet? <a href="./" style="color:var(--leaf)">See what's in it</a>.</p></form><div id="maker"></div></main>
+<script src="art.js"></script><script src="pack.js"></script>
+<script>{
+const byId=id=>document.getElementById(id),decode=text=>Uint8Array.from(atob(text),c=>c.charCodeAt(0));
+const unlock=async code=>{const encoder=new TextEncoder(),material=await crypto.subtle.importKey("raw",encoder.encode(code),"PBKDF2",false,["deriveKey"]),key=await crypto.subtle.deriveKey({name:"PBKDF2",hash:"SHA-256",salt:decode(SOUP_PACK.salt),iterations:SOUP_PACK.iterations},material,{name:"AES-GCM",length:256},false,["decrypt"]);return new TextDecoder().decode(await crypto.subtle.decrypt({name:"AES-GCM",iv:decode(SOUP_PACK.iv)},key,decode(SOUP_PACK.data)))};
+const openPack=async typed=>{const code=typed.trim().toUpperCase().replace(/\s/g,"");if(!code){byId("gateNote").textContent="Type the code first.";return}byId("gateNote").textContent="Opening your pack";let source;
+try{source=await unlock(code)}catch(e){byId("gateNote").textContent=window.crypto?.subtle?"That code didn't match. Check it against your Start here file.":"This browser can't open the pack. Try Safari or Chrome.";return}
+try{localStorage.setItem("soup-pack-code",code)}catch(e){/* they can type it again next time */}
+try{await SoupArt.loadFonts();new Function("SoupArt","root",source)(SoupArt,byId("maker"));byId("gate").hidden=true}catch(e){byId("gateNote").textContent="The pack opened but couldn't draw. Reload the page and try again."}};
+byId("gate").onsubmit=event=>{event.preventDefault();openPack(byId("code").value)};
+let known="";try{known=decodeURIComponent(location.hash.slice(1))||localStorage.getItem("soup-pack-code")||""}catch(e){/* type it in instead */}if(known){byId("code").value=known;openPack(known)}
+}</script></body></html>
